@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gracemobility. · Assistant ventes WhatsApp et réservation des essais</title>
+<meta name="description" content="L'assistant commercial WhatsApp de gracemobility. Côte d'Ivoire : il répond, qualifie, réserve les essais de la Wuling Bingo Plus et prépare le devis.">
+<link rel="icon" type="image/png" href="assets/img/monogramme-g.png">
+<link rel="stylesheet" href="style.css?v=20261206b">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <img src="assets/img/logo-gracemobility.png" alt="gracemobility. Côte d'Ivoire" class="logo">
+    </div>
+    <div class="top-title">
+      <h1>Assistant ventes WhatsApp <span>· réservation des essais</span></h1>
+      <p>Il répond à toute heure, qualifie le besoin, réserve l'essai au showroom et prépare le devis. Le conseiller reprend la main quand il le faut.</p>
+    </div>
+  </div>
+  <nav class="scen" aria-label="Conversations">
+    <button data-s="1" class="on"><b>1</b><span>Dimanche 20 h 15 · un chauffeur VTC</span></button>
+    <button data-s="2"><b>2</b><span>Rappel de l'essai et suite</span></button>
+    <button data-s="3"><b>3</b><span>Flotte d'entreprise · 8 véhicules</span></button>
+    <button class="replay" id="replay" title="Rejouer la conversation">↻ Rejouer</button>
+  </nav>
+</header>
+
+<main class="stage">
+  <section class="phone-col">
+    <div class="phone" id="phone">
+      <div class="notch"></div>
+      <div class="status"><span id="clock">20:15</span><span class="sig">▂▄▆ ᯤ ▮</span></div>
+      <div class="wa-head">
+        <span class="back">‹</span>
+        <span class="av"><img src="assets/img/monogramme-g.png" alt=""></span>
+        <div class="who">
+          <b>gracemobility. Côte d'Ivoire <i class="ok" title="Compte professionnel">✓</i></b>
+          <small id="presence">Compte professionnel</small>
+        </div>
+        <span class="ico">☏</span>
+      </div>
+      <div class="chat" id="chat"></div>
+      <div class="sheet" id="sheet" aria-hidden="true">
+        <div class="sheet-card">
+          <div class="grip"></div>
+          <div class="sheet-t" id="sheetT">Choisir</div>
+          <ul id="sheetL"></ul>
+          <div class="sheet-send" id="sheetSend">Envoyer</div>
+        </div>
+      </div>
+      <div class="wa-input"><span class="plus">＋</span><span class="field">Message</span><span class="mic">●</span></div>
+    </div>
+    <p class="phone-cap" id="cap">Conversation du client, sur son téléphone</p>
+  </section>
+
+  <aside class="side" id="side">
+    <div class="side-h">
+      <span class="eyebrow">Côté showroom</span>
+      <span class="live"><i></i> mis à jour en direct</span>
+    </div>
+
+    <div class="card prospect">
+      <div class="p-top">
+        <div>
+          <div class="p-kind" id="pKind">Prospect particulier</div>
+          <div class="p-name" id="pName">Nouveau contact WhatsApp</div>
+        </div>
+        <div class="p-score none" id="pScore"></div>
+      </div>
+      <ol class="steps" id="steps">
+        <li>Nouveau</li><li>Qualifié</li><li>Essai réservé</li><li>Devis</li>
+      </ol>
+      <div class="fields" id="fields"></div>
+      <div class="next" id="next"></div>
+    </div>
+
+    <div class="card agenda">
+      <div class="ag-h">
+        <div>
+          <div class="ag-t">Agenda des essais</div>
+          <div class="ag-s" id="agWeek">Semaine du lundi 7 au samedi 12 décembre 2026</div>
+        </div>
+        <div class="ag-legend">
+          <span><i class="lg free"></i>Libre</span><span><i class="lg busy"></i>Pris</span><span><i class="lg me"></i>Cette conversation</span>
+        </div>
+      </div>
+      <div class="ag-cars">
+        <span class="car"><b>VE1</b> Bingo Plus · Vert d'eau</span>
+        <span class="car"><b>VE2</b> Bingo Plus · Blanc</span>
+      </div>
+      <div class="ag-scroll"><table class="grid" id="grid"></table></div>
+      <div class="ag-foot" id="agFoot">Showroom Cocody ENA · essais de 45 min · 2 véhicules d'essai</div>
+    </div>
+  </aside>
+</main>
+
+<div class="modal" id="modal" aria-hidden="true"><div class="modal-in" id="modalIn"></div></div>
+
+<footer class="foot">
+  <p><b>Données d'exemple.</b> Client, conseiller, créneaux et devis sont des exemples. Prix indicatif, apport, taux et économies : hypothèses de calcul, sous réserve de l'offre du distributeur et de l'accord de la banque partenaire.</p>
+  <p class="src">Sources : autonomie jusqu'à 401 km et puissance 75 kW, <a href="https://fr.linkedin.com/posts/gracemobility-cotedivoire_gracemobility-wuling-bingo-activity-7460220393321062400-7B3q" target="_blank" rel="noopener">gracemobility. Côte d'Ivoire</a> ; recharge rapide 30 à 80 % en 30 à 35 min, <a href="https://en.wikipedia.org/wiki/Wuling_Bingo_Plus" target="_blank" rel="noopener">fiche Wuling Bingo Plus</a> ; showroom de Cocody 2 Plateaux derrière l'ENA, <a href="https://www.linfodrome.com/publi-reportage/107487-atc-comafrique-et-grace-mobility-presentent-leur-gamme-de-vehicules-electriques-a-abidjan" target="_blank" rel="noopener">L'Infodrome</a> ; 10 Bingo Plus livrées à Flot, <a href="https://gracemobility.io/blog-1" target="_blank" rel="noopener">gracemobility.io</a>. Photos : <a href="https://gracemobilityci.io" target="_blank" rel="noopener">gracemobilityci.io</a>.</p>
+</footer>
+<script src="app.js?v=20261206b"></script>
+</body>
+</html>
